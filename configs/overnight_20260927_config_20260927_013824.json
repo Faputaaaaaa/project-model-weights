@@ -1,0 +1,81 @@
+{
+  "img_size": 640,
+  "batch_size": 1,
+  "epochs": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "original_img_width": 4096,
+  "original_img_height": 2736,
+  "window_size": 640,
+  "window_stride": 320,
+  "crop_padding": 100,
+  "min_crop_size": 512,
+  "data_dir": "d:\\deeplearning\\learn\\xinpaide",
+  "label_format": "yolo",
+  "class_names": [
+    "missing",
+    "dirty"
+  ],
+  "class_name_map": {
+    "missing": 0,
+    "dirty": 1
+  },
+  "yolo_id_to_name": {
+    "0": "ghosting",
+    "1": "faint",
+    "2": "fuzziness",
+    "3": "missing",
+    "4": "dirty",
+    "5": "scratch",
+    "6": "body_scratch"
+  },
+  "max_objects": 10,
+  "lr_scheduler": "cosine",
+  "warmup_epochs": 2,
+  "use_augmentation": true,
+  "color_jitter": 0.3,
+  "random_flip": true,
+  "cls_weight": 1.0,
+  "bbox_weight": 1.0,
+  "nms_threshold": 0.5,
+  "score_threshold": 0.5,
+  "use_bbox_expansion": false,
+  "expand_missing": 1.3,
+  "expand_dirty": 1.1,
+  "experiment_name": "overnight_20260927",
+  "model_save_path": "experiments\\overnight_20260927\\models\\best_model.pth",
+  "log_dir": "experiments\\overnight_20260927\\logs",
+  "device": "cuda",
+  "num_workers": 0,
+  "pin_memory": true,
+  "use_amp": true,
+  "preprocess_method": "sliding_window",
+  "window_overlap": 0.5,
+  "train_img_dirs": [
+    "d:\\deeplearning\\learn\\xinpaide\\dirty\\images",
+    "d:\\deeplearning\\learn\\xinpaide\\missing\\images"
+  ],
+  "train_label_dirs": [
+    "d:\\deeplearning\\learn\\xinpaide\\dirty\\labels",
+    "d:\\deeplearning\\learn\\xinpaide\\missing\\labels"
+  ],
+  "val_img_dirs": [
+    "d:\\deeplearning\\learn\\xinpaide\\dirty\\images",
+    "d:\\deeplearning\\learn\\xinpaide\\missing\\images"
+  ],
+  "val_label_dirs": [
+    "d:\\deeplearning\\learn\\xinpaide\\dirty\\labels",
+    "d:\\deeplearning\\learn\\xinpaide\\missing\\labels"
+  ],
+  "test_img_dirs": [
+    "d:\\deeplearning\\learn\\xinpaide\\dirty\\images",
+    "d:\\deeplearning\\learn\\xinpaide\\missing\\images"
+  ],
+  "test_label_dirs": [
+    "d:\\deeplearning\\learn\\xinpaide\\dirty\\labels",
+    "d:\\deeplearning\\learn\\xinpaide\\missing\\labels"
+  ],
+  "train_samples_per_subset": 80,
+  "val_samples_per_subset": 20
+}
